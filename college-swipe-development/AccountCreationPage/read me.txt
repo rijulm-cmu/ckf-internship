@@ -1,0 +1,1 @@
+This is a working account creation page prototype. No links or buttons do anything but textboxes can be typed in. This design uses the College Swipe logo I saw on Groupme but let me know if I should not use that. Thanks and let me know what you think! Also, please do let me know where the GitHub Repo is.
